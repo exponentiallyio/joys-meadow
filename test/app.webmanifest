@@ -1,0 +1,26 @@
+{
+ "name": "Joy's Meadow (test)",
+ "short_name": "Joy test",
+ "description": "Meet Joy, a little shih tzu with a whole meadow to explore. Stroke her, throw her a ball, or just watch.",
+ "lang": "en",
+ "id": "/joys-meadow/test/",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#dfe5e3",
+ "theme_color": "#dfe5e3",
+ "icons": [
+  {
+   "src": "icon-192.png?v=687bdad5",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png?v=4e65a064",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
